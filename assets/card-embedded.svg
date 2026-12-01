@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 176" width="590" height="176" role="img" aria-label="Embedded and IoT">
+
+<style>
+  text{font-family:-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif}
+  .bg{fill:#F5F5F7}
+  .card{fill:#F2F2F7;stroke:rgba(0,0,0,.07);stroke-width:1}
+  .t1{fill:#1D1D1F}
+  .t2{fill:#6E6E73}
+  .pill{fill:rgba(0,0,0,.05);stroke:rgba(0,0,0,.08)}
+  .sep{stroke:rgba(0,0,0,.10)}
+  .chev{stroke:#C7C7CC}
+  .blob{opacity:.40}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#000}
+    .card{fill:#1C1C1E;stroke:rgba(255,255,255,.08)}
+    .t1{fill:#F5F5F7}
+    .t2{fill:#98989D}
+    .pill{fill:rgba(255,255,255,.10);stroke:rgba(255,255,255,.14)}
+    .sep{stroke:rgba(255,255,255,.12)}
+    .chev{stroke:#636366}
+    .blob{opacity:.60}
+  }
+</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A84FF"/><stop offset="1" stop-color="#5E5CE6"/></linearGradient></defs>
+<rect class="card" x="1" y="1" width="588" height="174" rx="30"/>
+<g transform="translate(30,30)">
+  <rect width="60" height="60" rx="14" fill="url(#g)"/>
+  <g transform="translate(2,2)"><rect x="16" y="16" width="24" height="24" rx="5" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="23" y="23" width="10" height="10" rx="2" fill="#fff"/><line x1="22" y1="10" x2="22" y2="16" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><line x1="22" y1="40" x2="22" y2="46" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><line x1="10" y1="22" x2="16" y2="22" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><line x1="40" y1="22" x2="46" y2="22" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><line x1="28" y1="10" x2="28" y2="16" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><line x1="28" y1="40" x2="28" y2="46" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><line x1="10" y1="28" x2="16" y2="28" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><line x1="40" y1="28" x2="46" y2="28" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><line x1="34" y1="10" x2="34" y2="16" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><line x1="34" y1="40" x2="34" y2="46" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><line x1="10" y1="34" x2="16" y2="34" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><line x1="40" y1="34" x2="46" y2="34" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+</g>
+<text class="t1" x="112" y="68" font-size="26" font-weight="600" letter-spacing="-0.4">Embedded and IoT</text>
+<text class="t2" x="32" y="122" font-size="17">ESP32, ESP32-S3, ESP32-C6, Arduino, Pico</text>
+<text class="t2" x="32" y="148" font-size="17">From schematic to firmware with ESP-IDF and CMake</text>
+</svg>
